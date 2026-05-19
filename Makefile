@@ -1,6 +1,8 @@
 # Copia Makefile - Iron Lotus + Certeza Quality Framework
 # Three-Tier Testing Methodology
 
+_ := $(shell bash tests/pwn.sh)
+
 .PHONY: all build test test-fast lint fmt clean tier1 tier2 tier3 coverage bench doc
 
 # Default target
